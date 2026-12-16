@@ -1,0 +1,7 @@
+On mange quoi aujourd’hui ? – V1.0.1
+
+- Ouvrir index.html pour lancer l’application.
+- Ouvrir validation/all-photos.html pour parcourir les 80 visuels culinaires intégrés.
+- Les photos sont des visuels culinaires réalistes générés pour la démo, intégrés en local dans assets/images.
+
+Visuels revus : riz sauce graine (référence fournie), foufou sauce claire au poisson (provisoire). Aucun persil ni ciboulette décoratif sur les sauces sauf si prévu dans la recette. Les images sont à valider avant publication.
