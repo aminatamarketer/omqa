@@ -1,12 +1,12 @@
 # Feuille de route
 
-## Référence actuelle : V1.0.1
+## Référence actuelle : V1.0.2 (en cours de validation)
 
 Prototype local avec 80 recettes et 80 visuels générés. Stabilisation avant mise en ligne.
 
 ## Priorités
 
-1. Restaurer le script principal manquant lors de l’import GitHub et vérifier l’intégrité du dépôt.
+1. [Terminé] Restaurer le script principal et vérifier les 80 recettes, 80 images, ressources et la syntaxe JavaScript. Les tests fonctionnels restent à réaliser.
 2. Contrôler les 80 images recette par recette : authenticité, ingrédients, présentation, cadrage ; revoir en priorité la sauce claire au poisson et les sauces concernées.
 3. Vérifier les quantités et les préparations des 80 recettes, notamment avec Marmiton et Koki Afrique comme références, sans recopier leurs textes.
 4. Vérifier les interactions : suggestions du jour, complément du menu, conservation des repas personnels, portions, filtres et recherche par ingrédients.

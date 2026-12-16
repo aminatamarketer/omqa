@@ -1,5 +1,7 @@
 # Historique des versions
 
+- V1.0.2 : alignement du numéro de version affiché, vérification du dépôt et ajout du fichier .gitignore. Aucun changement du contenu culinaire ni du PDF.
+
 - V1.0.1 : visuels sauce graine et sauce claire revus ; sauce claire au poisson encore provisoire.
 - V1.0 : 80 illustrations intégrées et galerie complète.
 - V0.9 : six premiers visuels et galerie de comparaison.
