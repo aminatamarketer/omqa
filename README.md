@@ -29,4 +29,4 @@ Exécuter `node scripts/check.mjs` depuis la racine. Ouvrir ensuite l’applicat
 
 Planning hebdomadaire à trois repas, suggestions, saisie libre, 80 recettes, filtres, portions, favoris, recherche par ingrédients et export PDF A4 paysage. Les images sont générées par IA et restent à valider sur le plan culinaire. Le compte et les notifications sont des parcours locaux/prototypes, sans authentification réelle ni envoi de notifications.
 
-Aucun déploiement Netlify, Firebase ou Supabase n’est prévu à cette étape. Ne pas ajouter de secrets ou de données personnelles au dépôt. CAP reste indépendant.
+Aucun déploiement Netlify, Firebase ou Supabase n’est prévu à cette étape. Ne pas ajouter de secrets ou de données personnelles au dépôt. 
